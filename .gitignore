@@ -1,0 +1,8 @@
+﻿node_modules/
+*.h5
+*.keras
+*.pth
+*.tflite
+.env
+build/
+dist/
